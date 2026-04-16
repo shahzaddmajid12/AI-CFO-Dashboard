@@ -1,5 +1,5 @@
 /**
- * CLI entry point.
+ * CLI entry point
  *
  * Usage:
  *   npx ts-node src/chat.ts                  # interactive REPL
